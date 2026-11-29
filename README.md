@@ -1,8 +1,8 @@
 # 🎬 YT-Vidclipper
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen.svg)](https://yt-vidclipper-fe.vercel.app/)
-[![Frontend Repo](https://img.shields.io/badge/Frontend-Repository-blue.svg)](https://github.com/divyanshusoni21/Yt-vidclipper-fe)
 [![Backend Repo](https://img.shields.io/badge/Backend-Repository-blue.svg)](https://github.com/divyanshusoni21/Yt-Vidclipper-be)
+[![MCP Repo](https://img.shields.io/badge/MCP-Repository-8A2BE2.svg)](https://github.com/divyanshusoni21/yt-vidclipper-mcp)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED.svg?logo=docker&logoColor=white)](https://www.docker.com/)
 [![Celery](https://img.shields.io/badge/Celery-Distributed_Tasks-37814A.svg?logo=celery&logoColor=white)](https://docs.celeryq.dev/)
 
@@ -93,6 +93,9 @@ The entire backend stack is containerized for seamless local development and rel
 *   **Data Persistence:** Uses Docker volumes for persistent database records and Redis cache states across container restarts.
 
 ---
+
+## 🔌 MCP Server (AI Assistant Integration)
+YT-Vidclipper includes a standalone local [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server (`yt-vidclipper-mcp`) so AI assistants like Claude Desktop, Cursor, and Antigravity can clip YouTube videos, poll or cancel jobs and download MP4 files directly to your machine.
 
 ## 🤖 AI Integration & Development Strategy
 To bring this full-stack product to life quickly and efficiently:
